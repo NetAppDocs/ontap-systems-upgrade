@@ -18,7 +18,7 @@ Use this procedure if you want to upgrade controller hardware in the following s
 * ASA upgrades to an ASA r2 replacement system aren't supported. For information on migrating data from an ASA to ASA r2 system, see link:https://docs.netapp.com/us-en/asa-r2/install-setup/set-up-data-access.html[Enable data access from SAN hosts to your ASA r2 storage system^].
 * When you upgrade to a system introduced in ONTAP 9.15.1 or later, ONTAP converts the storage efficiency of existing volumes and applies the new storage efficiency features that make use of the dedicatecd offload functionality. This is an automatic background process that requires QuickAssist Technology support. It has no visible performance impact on the system. For certain systems, storage efficiency is enabled by default only on existing thin-provisioned volumes that had storage efficiency enabled before upgrading to ONTAP 9.15.1 or later. 
 +
-link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html[Learn more about storage efficiency, including the supported systems^]
+link:https://review.docs.netapp.com/us-en/ontap_ontap-9201/concepts/builtin-storage-efficiency-concept.html[Learn more about storage efficiency, including the supported systems^]
 
 * The hardware upgrade procedures have been simplified in ONTAP 9.8 with the introduction of the automatic port placement feature.
 ====
