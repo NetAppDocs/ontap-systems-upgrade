@@ -49,7 +49,7 @@ To perform an upgrade listed in the above table, see link:other-references.html[
 The following table shows the supported controller upgrade combinations using ARL for AFF and FAS systems introduced in ONTAP 9.15.1 or later. If your controller upgrade combination isn't listed, contact technical support.
 
 |===
-|Existing controller |Replacement controller |Supported beginning with ONTAP...
+|Existing controller |Replacement controller introduced in ONTAP 9.15.1 or later |Supported beginning with ONTAP...
 
 |AFF A400 |AFF A50 ^2^ |9.16.1
 |AFF A300 |AFF A50 ^2^	|9.16.1
