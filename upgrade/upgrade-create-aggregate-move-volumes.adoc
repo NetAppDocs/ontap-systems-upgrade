@@ -12,7 +12,7 @@ summary: You create at least an aggregate on each of the new nodes to store the 
 You create at least an aggregate on each of the new nodes to store the volumes you want to move from the original nodes. You must identify an aggregate for each volume and move each volume individually.
 
 .Before you begin
-* If you are running ONTAP 9.19.1 and earlier and you are moving a volume from a system that uses 8k adaptive compression to a system that supports QuickAssist Technology and 32k compression, you should link:https://review.docs.netapp.com/us-en/ontap_aherbin-ontap-9201/volumes/increase-volume-active-file-system-size.html[increase the size of the volume's active file system^] before moving the volume.
+* If you are running ONTAP 9.19.1 or earlier and you are moving a volume from a system that uses 8k adaptive compression to a system that supports QuickAssist Technology and 32k compression, you should link:https://review.docs.netapp.com/us-en/ontap_aherbin-ontap-9201/volumes/increase-volume-active-file-system-size.html[increase the size of the volume's active file system^] before moving the volume.
 +
 Learn about link:https://review.docs.netapp.com/us-en/ontap_aherbin-ontap-9201/concepts/builtin-storage-efficiency-concept.html[AFF and FAS platforms that support QuickAssist Technology and 32k compression^]
 * Data protection mirror relationships must have been initialized before you can move a volume.
