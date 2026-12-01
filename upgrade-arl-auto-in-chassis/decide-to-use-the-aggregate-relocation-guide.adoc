@@ -109,7 +109,7 @@ a|9.11.1P7 or later patch releases (FAS2620) ^2^
 |9.10.1P10, 9.11.1P6 and later
 |===
 
-^1^ When you upgrade from a system that does not support QuickAssist Technology (QAT) to a system that does, ONTAP converts the storage efficiency of existing volumes from 8k adaptive compression to 32k data compression using a dedicated offload processor. QAT is required for dedicated offload processor storage efficiency and it is enabled by default on supported systems. link:https://review.docs.netapp.com/us-en/ontap_aherbin-ontap-9201/concepts/builtin-storage-efficiency-concept.html[Learn more about systems that support QAT and dedicated offload processor storage efficiency^].
+^1^ When you upgrade from a system that does not support QuickAssist Technology (QAT) to a system that does, ONTAP converts the storage efficiency of existing volumes from 8k adaptive compression to 32k data compression using a dedicated offload processor. QAT is required for dedicated offload processor storage efficiency and it is enabled by default on supported systems. link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html[Learn more about systems that support QAT and dedicated offload processor storage efficiency^].
 
 ^2^ The AFF A200 and FAS2620 systems don't support ONTAP versions later than 9.11.1.
 
